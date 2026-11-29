@@ -160,5 +160,23 @@
 "time_valid": false,
 "description": "WWE Premium Live Event\nStart time not announced yet\nhttps://en.wikipedia.org/wiki/List_of_WWE_pay-per-view_and_livestreaming_supercards",
 "location": "State Farm Stadium, Glendale, Arizona"
+},
+{
+"uid": "wwe-2027-02-27-elimination-chamber@sports-calendar",
+"title": "🤼 Elimination Chamber (time TBD)",
+"start": "2027-02-27T00:00:00-05:00",
+"hours": 4,
+"time_valid": false,
+"description": "WWE Premium Live Event\nStart time not announced yet\nhttps://en.wikipedia.org/wiki/List_of_WWE_pay-per-view_and_livestreaming_supercards",
+"location": "Prudential Center, Newark, New Jersey"
+},
+{
+"uid": "wwe-2027-06-12-tba@sports-calendar",
+"title": "🤼 TBA (time TBD)",
+"start": "2027-06-12T00:00:00-04:00",
+"hours": 4,
+"time_valid": false,
+"description": "WWE Premium Live Event\nWill feature Rey Mysterio's retirement match\nStart time not announced yet\nhttps://en.wikipedia.org/wiki/List_of_WWE_pay-per-view_and_livestreaming_supercards",
+"location": "Estadio Banorte, Coyoacán, Mexico City, Mexico"
 }
 ]
