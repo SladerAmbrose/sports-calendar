@@ -198,6 +198,15 @@
 "location": "American Airlines Center, Dallas, TX"
 },
 {
+"uid": "espn-nba-401938765@sports-calendar",
+"title": "🏀 Trail Blazers @ Mavericks",
+"start": "2026-12-11T01:00:00+00:00",
+"hours": 2.5,
+"time_valid": true,
+"description": "Dallas Mavericks\nTrail Blazers @ Mavericks (12-10)\nRegular Season\nhttps://www.espn.com/nba/game/_/gameId/401938765/trail-blazers-mavericks",
+"location": "American Airlines Center, Dallas, TX"
+},
+{
 "uid": "espn-nba-401910109@sports-calendar",
 "title": "🏀 Bucks @ Mavericks",
 "start": "2026-12-15T01:00:00+00:00",
