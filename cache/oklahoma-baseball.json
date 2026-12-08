@@ -1,5 +1,491 @@
 [
 {
+"uid": "espn-college-baseball-401939478@sports-calendar",
+"title": "⚾ Arizona vs Oklahoma",
+"start": "2027-02-19T17:00:00+00:00",
+"hours": 3,
+"time_valid": true,
+"description": "Oklahoma Baseball\nRegular Season · Shriners Children's College Showdown",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939479@sports-calendar",
+"title": "⚾ Clemson vs Oklahoma",
+"start": "2027-02-20T21:00:00+00:00",
+"hours": 3,
+"time_valid": true,
+"description": "Oklahoma Baseball\nRegular Season · Shriners Children's College Showdown",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939480@sports-calendar",
+"title": "⚾ TCU vs Oklahoma",
+"start": "2027-02-22T00:30:00+00:00",
+"hours": 3,
+"time_valid": true,
+"description": "Oklahoma Baseball\nRegular Season · Shriners Children's College Showdown",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939481@sports-calendar",
+"title": "⚾ Omaha @ Oklahoma (time TBD)",
+"start": "2027-02-26T05:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939482@sports-calendar",
+"title": "⚾ Omaha @ Oklahoma (time TBD)",
+"start": "2027-02-27T05:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939483@sports-calendar",
+"title": "⚾ Omaha @ Oklahoma (time TBD)",
+"start": "2027-02-28T05:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939484@sports-calendar",
+"title": "⚾ Texas Tech @ Oklahoma (time TBD)",
+"start": "2027-03-02T05:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939485@sports-calendar",
+"title": "⚾ UC Irvine vs Oklahoma",
+"start": "2027-03-06T00:00:00+00:00",
+"hours": 3,
+"time_valid": true,
+"description": "Oklahoma Baseball\nRegular Season · Frisco College Baseball Classic",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939486@sports-calendar",
+"title": "⚾ Kansas vs Oklahoma",
+"start": "2027-03-06T22:00:00+00:00",
+"hours": 3,
+"time_valid": true,
+"description": "Oklahoma Baseball\nRegular Season · Frisco College Baseball Classic",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939487@sports-calendar",
+"title": "⚾ Southern Miss vs Oklahoma",
+"start": "2027-03-07T21:00:00+00:00",
+"hours": 3,
+"time_valid": true,
+"description": "Oklahoma Baseball\nRegular Season · Frisco College Baseball Classic",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939488@sports-calendar",
+"title": "⚾ Kansas @ Oklahoma (time TBD)",
+"start": "2027-03-08T05:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939489@sports-calendar",
+"title": "⚾ San Diego St @ Oklahoma (time TBD)",
+"start": "2027-03-12T05:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939490@sports-calendar",
+"title": "⚾ San Diego St @ Oklahoma (time TBD)",
+"start": "2027-03-13T05:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939491@sports-calendar",
+"title": "⚾ San Diego St @ Oklahoma (time TBD)",
+"start": "2027-03-14T05:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939492@sports-calendar",
+"title": "⚾ S Dakota St @ Oklahoma (time TBD)",
+"start": "2027-03-16T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939493@sports-calendar",
+"title": "⚾ Oklahoma @ Tennessee",
+"start": "2027-03-19T22:00:00+00:00",
+"hours": 3,
+"time_valid": true,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939494@sports-calendar",
+"title": "⚾ Oklahoma @ Tennessee",
+"start": "2027-03-20T20:00:00+00:00",
+"hours": 3,
+"time_valid": true,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939495@sports-calendar",
+"title": "⚾ Oklahoma @ Tennessee",
+"start": "2027-03-21T17:00:00+00:00",
+"hours": 3,
+"time_valid": true,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939496@sports-calendar",
+"title": "⚾ Oklahoma @ Oklahoma St (time TBD)",
+"start": "2027-03-23T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939189@sports-calendar",
+"title": "⚾ Auburn @ Oklahoma (time TBD)",
+"start": "2027-03-25T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939190@sports-calendar",
+"title": "⚾ Auburn @ Oklahoma (time TBD)",
+"start": "2027-03-26T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939191@sports-calendar",
+"title": "⚾ Auburn @ Oklahoma (time TBD)",
+"start": "2027-03-27T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939497@sports-calendar",
+"title": "⚾ Oklahoma @ Dallas Baptist (time TBD)",
+"start": "2027-03-30T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939293@sports-calendar",
+"title": "⚾ Georgia @ Oklahoma (time TBD)",
+"start": "2027-04-02T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939294@sports-calendar",
+"title": "⚾ Georgia @ Oklahoma (time TBD)",
+"start": "2027-04-03T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939295@sports-calendar",
+"title": "⚾ Georgia @ Oklahoma (time TBD)",
+"start": "2027-04-04T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939498@sports-calendar",
+"title": "⚾ Oklahoma @ TCU (time TBD)",
+"start": "2027-04-06T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939499@sports-calendar",
+"title": "⚾ Oklahoma @ Texas A&M (time TBD)",
+"start": "2027-04-09T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939500@sports-calendar",
+"title": "⚾ Oklahoma @ Texas A&M (time TBD)",
+"start": "2027-04-10T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939501@sports-calendar",
+"title": "⚾ Oklahoma @ Texas A&M (time TBD)",
+"start": "2027-04-11T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939502@sports-calendar",
+"title": "⚾ N Colorado @ Oklahoma (time TBD)",
+"start": "2027-04-13T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939503@sports-calendar",
+"title": "⚾ N Colorado @ Oklahoma (time TBD)",
+"start": "2027-04-14T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939504@sports-calendar",
+"title": "⚾ Kentucky @ Oklahoma (time TBD)",
+"start": "2027-04-16T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939505@sports-calendar",
+"title": "⚾ Kentucky @ Oklahoma (time TBD)",
+"start": "2027-04-17T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939506@sports-calendar",
+"title": "⚾ Kentucky @ Oklahoma (time TBD)",
+"start": "2027-04-18T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939507@sports-calendar",
+"title": "⚾ Oral Roberts @ Oklahoma (time TBD)",
+"start": "2027-04-20T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939467@sports-calendar",
+"title": "⚾ Oklahoma @ Missouri (time TBD)",
+"start": "2027-04-23T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939468@sports-calendar",
+"title": "⚾ Oklahoma @ Missouri (time TBD)",
+"start": "2027-04-24T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939469@sports-calendar",
+"title": "⚾ Oklahoma @ Missouri (time TBD)",
+"start": "2027-04-25T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939508@sports-calendar",
+"title": "⚾ Dallas Baptist @ Oklahoma (time TBD)",
+"start": "2027-04-27T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939421@sports-calendar",
+"title": "⚾ Oklahoma @ Mississippi St (time TBD)",
+"start": "2027-04-30T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939422@sports-calendar",
+"title": "⚾ Oklahoma @ Mississippi St (time TBD)",
+"start": "2027-05-01T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939423@sports-calendar",
+"title": "⚾ Oklahoma @ Mississippi St (time TBD)",
+"start": "2027-05-02T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939509@sports-calendar",
+"title": "⚾ Texas Tech @ Oklahoma (time TBD)",
+"start": "2027-05-03T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939510@sports-calendar",
+"title": "⚾ Texas @ Oklahoma (time TBD)",
+"start": "2027-05-06T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939511@sports-calendar",
+"title": "⚾ Texas @ Oklahoma (time TBD)",
+"start": "2027-05-07T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939512@sports-calendar",
+"title": "⚾ Texas @ Oklahoma (time TBD)",
+"start": "2027-05-08T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939513@sports-calendar",
+"title": "⚾ Oklahoma @ Ole Miss",
+"start": "2027-05-14T23:30:00+00:00",
+"hours": 3,
+"time_valid": true,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939514@sports-calendar",
+"title": "⚾ Oklahoma @ Ole Miss",
+"start": "2027-05-15T21:00:00+00:00",
+"hours": 3,
+"time_valid": true,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939515@sports-calendar",
+"title": "⚾ Oklahoma @ Ole Miss",
+"start": "2027-05-16T18:30:00+00:00",
+"hours": 3,
+"time_valid": true,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939516@sports-calendar",
+"title": "⚾ Oklahoma @ Oral Roberts (time TBD)",
+"start": "2027-05-18T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939517@sports-calendar",
+"title": "⚾ South Carolina @ Oklahoma (time TBD)",
+"start": "2027-05-20T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939518@sports-calendar",
+"title": "⚾ South Carolina @ Oklahoma (time TBD)",
+"start": "2027-05-21T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
+"uid": "espn-college-baseball-401939519@sports-calendar",
+"title": "⚾ South Carolina @ Oklahoma (time TBD)",
+"start": "2027-05-22T04:00:00+00:00",
+"hours": 3,
+"time_valid": false,
+"description": "Oklahoma Baseball\nRegular Season",
+"location": ""
+},
+{
 "uid": "espn-college-baseball-401847471@sports-calendar",
 "title": "⚾ Oklahoma vs Texas Tech",
 "start": "2026-02-13T17:00:00+00:00",
