@@ -792,6 +792,15 @@
 "location": "Circuit de Monaco"
 },
 {
+"uid": "espn-f1-600063508-401940556@sports-calendar",
+"title": "🏎️ MSC Cruises Portuguese GP – Race",
+"start": "2027-06-20T14:00:00+00:00",
+"hours": 2,
+"time_valid": true,
+"description": "Formula 1\nMSC Cruises Portuguese Grand Prix",
+"location": "Autódromo Internacional Do Algarve"
+},
+{
 "uid": "espn-f1-600063509-401940558@sports-calendar",
 "title": "🏎️ Tag Heuer British GP – Sprint Qualifying",
 "start": "2027-07-02T15:30:00+00:00",
@@ -952,6 +961,15 @@
 "time_valid": true,
 "description": "Formula 1\nQatar Airways Azerbaijan Grand Prix\n📺 Apple TV",
 "location": "Baku City Circuit"
+},
+{
+"uid": "espn-f1-600063516-401940596@sports-calendar",
+"title": "🏎️ MSC Cruises Turkish GP – Race",
+"start": "2027-10-03T12:00:00+00:00",
+"hours": 2,
+"time_valid": true,
+"description": "Formula 1\nMSC Cruises Turkish Grand Prix",
+"location": "Istanbul Racing Circuit"
 },
 {
 "uid": "espn-f1-600063517-401940600@sports-calendar",
