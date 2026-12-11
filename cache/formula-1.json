@@ -792,12 +792,21 @@
 "location": "Circuit de Monaco"
 },
 {
+"uid": "espn-f1-600063508-401940555@sports-calendar",
+"title": "🏎️ MSC Cruises Portuguese GP – Qualifying",
+"start": "2027-06-19T15:00:00+00:00",
+"hours": 1,
+"time_valid": true,
+"description": "Formula 1\nMSC Cruises Portuguese Grand Prix\n📺 Apple TV",
+"location": "Autódromo Internacional Do Algarve"
+},
+{
 "uid": "espn-f1-600063508-401940556@sports-calendar",
 "title": "🏎️ MSC Cruises Portuguese GP – Race",
 "start": "2027-06-20T14:00:00+00:00",
 "hours": 2,
 "time_valid": true,
-"description": "Formula 1\nMSC Cruises Portuguese Grand Prix",
+"description": "Formula 1\nMSC Cruises Portuguese Grand Prix\n📺 Apple TV",
 "location": "Autódromo Internacional Do Algarve"
 },
 {
@@ -963,12 +972,21 @@
 "location": "Baku City Circuit"
 },
 {
+"uid": "espn-f1-600063516-401940595@sports-calendar",
+"title": "🏎️ MSC Cruises Turkish GP – Qualifying",
+"start": "2027-10-02T13:00:00+00:00",
+"hours": 1,
+"time_valid": true,
+"description": "Formula 1\nMSC Cruises Turkish Grand Prix\n📺 Apple TV",
+"location": "Istanbul Racing Circuit"
+},
+{
 "uid": "espn-f1-600063516-401940596@sports-calendar",
 "title": "🏎️ MSC Cruises Turkish GP – Race",
 "start": "2027-10-03T12:00:00+00:00",
 "hours": 2,
 "time_valid": true,
-"description": "Formula 1\nMSC Cruises Turkish Grand Prix",
+"description": "Formula 1\nMSC Cruises Turkish Grand Prix\n📺 Apple TV",
 "location": "Istanbul Racing Circuit"
 },
 {
