@@ -171,6 +171,33 @@
 "location": "Prudential Center, Newark, New Jersey"
 },
 {
+"uid": "wwe-2027-03-06-saturday-night-s-main-event-orlando@sports-calendar",
+"title": "🤼 Saturday Night's Main Event: Orlando (time TBD)",
+"start": "2027-03-06T00:00:00-05:00",
+"hours": 4,
+"time_valid": false,
+"description": "WWE Premium Live Event\nSequentially referred to as Saturday Night's Main Event 46\nStart time not announced yet\nhttps://en.wikipedia.org/wiki/List_of_WWE_pay-per-view_and_livestreaming_supercards",
+"location": "Kia Center, Orlando, Florida"
+},
+{
+"uid": "wwe-2027-04-10-wrestlemania-43@sports-calendar",
+"title": "🤼 WrestleMania 43 – Night 1 (time TBD)",
+"start": "2027-04-10T00:00:00-04:00",
+"hours": 4,
+"time_valid": false,
+"description": "WWE Premium Live Event\nWill air as a two-part event\nStart time not announced yet\nhttps://en.wikipedia.org/wiki/List_of_WWE_pay-per-view_and_livestreaming_supercards",
+"location": "Riyadh, Saudi Arabia"
+},
+{
+"uid": "wwe-2027-04-11-wrestlemania-43@sports-calendar",
+"title": "🤼 WrestleMania 43 – Night 2 (time TBD)",
+"start": "2027-04-11T00:00:00-04:00",
+"hours": 4,
+"time_valid": false,
+"description": "WWE Premium Live Event\nWill air as a two-part event\nStart time not announced yet\nhttps://en.wikipedia.org/wiki/List_of_WWE_pay-per-view_and_livestreaming_supercards",
+"location": "Riyadh, Saudi Arabia"
+},
+{
 "uid": "wwe-2027-06-12-tba@sports-calendar",
 "title": "🤼 TBA (time TBD)",
 "start": "2027-06-12T00:00:00-04:00",
