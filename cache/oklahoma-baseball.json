@@ -91,11 +91,11 @@
 },
 {
 "uid": "espn-college-baseball-401939488@sports-calendar",
-"title": "⚾ Kansas @ Oklahoma (time TBD)",
-"start": "2027-03-08T05:00:00+00:00",
+"title": "⚾ Kansas vs Oklahoma",
+"start": "2027-03-08T19:00:00+00:00",
 "hours": 3,
-"time_valid": false,
-"description": "Oklahoma Baseball\nRegular Season",
+"time_valid": true,
+"description": "Oklahoma Baseball\nRegular Season · Frisco College Baseball Classic",
 "location": ""
 },
 {
