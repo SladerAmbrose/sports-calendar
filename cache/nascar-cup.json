@@ -358,5 +358,365 @@
 "time_valid": true,
 "description": "NASCAR Cup\nNASCAR Cup Series at Miami\n🥇 Ryan Blaney  🥈 Tyler Reddick  🥉 William Byron\n📺 NBC, HBO Max",
 "location": ""
+},
+{
+"uid": "espn-nascar-premier-202702130043-202702130043@sports-calendar",
+"title": "🏁 Wheatley Vodka Clash",
+"start": "2027-02-14T01:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nWheatley Vodka Clash\n📺 FS1, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202702180044-202702180044@sports-calendar",
+"title": "🏁 Duel #1",
+"start": "2027-02-19T00:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nDuel #1\n📺 FS1, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202702180045-202702180045@sports-calendar",
+"title": "🏁 Duel #2",
+"start": "2027-02-19T01:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nDuel #2\n📺 FS1, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202702210001-202702210001@sports-calendar",
+"title": "🏁 Daytona 500",
+"start": "2027-02-21T19:30:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nDaytona 500\n📺 Fox, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202702280025-202702280025@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Atlanta",
+"start": "2027-02-28T05:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Atlanta\n📺 Fox, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202703073998-202703073998@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Circuit of the Americas",
+"start": "2027-03-07T05:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Circuit of the Americas\n📺 FS1, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202703140023-202703140023@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Phoenix",
+"start": "2027-03-14T05:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Phoenix\n📺 Fox, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202703210028-202703210028@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Las Vegas",
+"start": "2027-03-21T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Las Vegas\n📺 Fox, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202704040030-202704040030@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Darlington",
+"start": "2027-04-04T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Darlington\n📺 Fox, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202704110031-202704110031@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Bristol",
+"start": "2027-04-11T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Bristol\n📺 Fox, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202704180015-202704180015@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Martinsville",
+"start": "2027-04-18T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Martinsville\n📺 Fox, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202704250022-202704250022@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Talladega",
+"start": "2027-04-25T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Talladega\n📺 Fox, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202705020054-202705020054@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Texas",
+"start": "2027-05-02T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Texas\n📺 Fox, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202705090757-202705090757@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Kansas",
+"start": "2027-05-09T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Kansas\n📺 Fox, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202705160004-202705160004@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Dover",
+"start": "2027-05-16T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Dover\n📺 Fox, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202705230027-202705230027@sports-calendar",
+"title": "🏁 NASCAR Cup Series All Star Race",
+"start": "2027-05-23T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series All Star Race\n📺 Fox, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202705300003-202705300003@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Charlotte",
+"start": "2027-05-30T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Charlotte\n📺 Prime Video, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202706064001-202706064001@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Nashville",
+"start": "2027-06-06T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Nashville\n📺 Prime Video, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202706130011-202706130011@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Pocono",
+"start": "2027-06-13T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Pocono\n📺 Prime Video, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202706200014-202706200014@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Michigan",
+"start": "2027-06-20T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Michigan\n📺 Prime Video, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202706270038-202706270038@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Chicago",
+"start": "2027-06-27T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Chicago\n📺 Prime Video, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202707040746-202707040746@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Iowa",
+"start": "2027-07-04T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Iowa\n📺 TNT, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202707110008-202707110008@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Sonoma",
+"start": "2027-07-11T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Sonoma\n📺 TNT, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202707180029-202707180029@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Atlanta",
+"start": "2027-07-18T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Atlanta\n📺 TNT, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202707250012-202707250012@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Indianapolis",
+"start": "2027-07-25T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Indianapolis\n📺 TNT, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202708014266-202708014266@sports-calendar",
+"title": "🏁 NASCAR Cup Series at San Diego",
+"start": "2027-08-01T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at San Diego\n📺 TNT, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202708140016-202708140016@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Bristol",
+"start": "2027-08-14T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Bristol\n📺 USA Net, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202708224249-202708224249@sports-calendar",
+"title": "🏁 NASCAR Cup Series at World Wide Technology Raceway",
+"start": "2027-08-22T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at World Wide Technology Raceway\n📺 USA Net, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202708280009-202708280009@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Daytona",
+"start": "2027-08-28T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Daytona\n📺 USA Net, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202709053891-202709053891@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Darlington",
+"start": "2027-09-05T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Darlington\n📺 USA Net, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202709110018-202709110018@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Richmond",
+"start": "2027-09-11T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Richmond\n📺 USA Net, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202709190013-202709190013@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Watkins Glen",
+"start": "2027-09-19T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Watkins Glen\n📺 USA Net, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202709260010-202709260010@sports-calendar",
+"title": "🏁 NASCAR Cup Series at New Hampshire",
+"start": "2027-09-26T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at New Hampshire\n📺 USA Net, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202710030039-202710030039@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Kansas",
+"start": "2027-10-03T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Kansas\n📺 USA Net, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202710100787-202710100787@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Las Vegas",
+"start": "2027-10-10T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Las Vegas\n📺 USA Net, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202710170021-202710170021@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Charlotte",
+"start": "2027-10-17T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Charlotte\n📺 USA Net",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202710240053-202710240053@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Phoenix",
+"start": "2027-10-24T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Phoenix\n📺 USA Net, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202710310041-202710310041@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Talladega",
+"start": "2027-10-31T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Talladega\n📺 USA Net, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202711070020-202711070020@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Martinsville",
+"start": "2027-11-07T04:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Martinsville\n📺 USA Net, HBO Max",
+"location": ""
+},
+{
+"uid": "espn-nascar-premier-202711140042-202711140042@sports-calendar",
+"title": "🏁 NASCAR Cup Series at Miami",
+"start": "2027-11-14T05:00:00+00:00",
+"hours": 3.5,
+"time_valid": true,
+"description": "NASCAR Cup\nNASCAR Cup Series at Miami\n📺 USA Net, HBO Max",
+"location": ""
 }
 ]
