@@ -131,7 +131,7 @@
 "start": "2026-12-28T01:20:00+00:00",
 "hours": 3.5,
 "time_valid": true,
-"description": "Dallas Cowboys\nJaguars @ Cowboys (5-9)\nRegular Season · Week 16\n📺 NBC\nhttps://www.espn.com/nfl/game/_/gameId/401873154/jaguars-cowboys",
+"description": "Final: Jaguars 30, Cowboys 24 (L)\nDallas Cowboys\nJaguars (10-4) @ Cowboys (5-9)\nRegular Season · Week 16\n📺 NBC\nhttps://www.espn.com/nfl/game/_/gameId/401873154/jaguars-cowboys",
 "location": "AT&T Stadium, Arlington, TX"
 },
 {
@@ -140,7 +140,7 @@
 "start": "2027-01-03T18:00:00+00:00",
 "hours": 3.5,
 "time_valid": true,
-"description": "Dallas Cowboys\nGiants @ Cowboys (5-9)\nRegular Season · Week 17\n📺 Fox\nhttps://www.espn.com/nfl/game/_/gameId/401873165/giants-cowboys",
+"description": "Dallas Cowboys\nGiants @ Cowboys (5-10)\nRegular Season · Week 17\n📺 Fox\nhttps://www.espn.com/nfl/game/_/gameId/401873165/giants-cowboys",
 "location": "AT&T Stadium, Arlington, TX"
 },
 {
@@ -149,7 +149,7 @@
 "start": "2027-01-10T05:00:00+00:00",
 "hours": 3.5,
 "time_valid": false,
-"description": "Dallas Cowboys\nCowboys (5-9) @ Commanders\nRegular Season · Week 18 · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/gameId/401873175/cowboys-commanders",
+"description": "Dallas Cowboys\nCowboys (5-10) @ Commanders\nRegular Season · Week 18 · Flex Game: 1/9 or 1/10\nhttps://www.espn.com/nfl/game/_/gameId/401873175/cowboys-commanders",
 "location": "Northwest Stadium, Landover, MD"
 }
 ]
